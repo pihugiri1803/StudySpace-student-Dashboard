@@ -1,0 +1,6 @@
+{
+  "name": "StudySpace",
+  "description": "Smart study companion for college students with task management, weekly calendar, study planner, notes, analytics, and Gemini AI study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
